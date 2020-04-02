@@ -3,6 +3,7 @@ And with some explain comments.
 
 Index:
 * [PacketHandler](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#packethandler)
+* [MovementHandler](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#packethandler)
 
 
 
