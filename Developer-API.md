@@ -1,6 +1,11 @@
 This section will place all api usage documentation of the spigot
 And with some explain comments.
 
+Index:
+* [PacketHandler](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#packethandler)
+
+
+
 ***
 
 ## PacketHandler
