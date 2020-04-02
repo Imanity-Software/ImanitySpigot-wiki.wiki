@@ -6,7 +6,7 @@ And with some explain comments.
 ## PacketHandler
 
 PacketHandler is the thing to control packets.
-To make everything easier without any plugin and doing any reflection.```
+To make everything easier without any plugin and doing any reflection.
 
 Class: spg.lgdev.handler.PacketHandler
 
@@ -30,7 +30,13 @@ public class ExamplePacketHandler implements PacketHandler {
 }
 ```
 
+
+
 ***
+
 
 ## MovementHandler
 
+MovementHandler is the thing to control player movements
+It is way better from bukkit PlayerMovement due to performance
+I would recommend to use this and disable PlayerMoveEvent if you can switch.
