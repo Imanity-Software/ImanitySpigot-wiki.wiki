@@ -5,8 +5,8 @@ And with some explain comments.
 
 ## PacketHandler
 
-PacketHandler is the thing to control packets.
-To make everything easier without any plugin and doing any reflection.
+```PacketHandler is the thing to control packets.
+To make everything easier without any plugin and doing any reflection.```
 
 Class: spg.lgdev.handler.PacketHandler
 
