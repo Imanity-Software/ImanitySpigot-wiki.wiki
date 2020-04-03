@@ -5,6 +5,8 @@ Index:
 * [PacketHandler](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#packethandler)
 * [MovementHandler](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#movementhandler)
 * [AIHandler](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#aihandler)
+* Events:
+
 
 
 
@@ -135,3 +137,110 @@ public class ExampleAIHandler implements AIHandler {
     }
 }
 ```
+
+
+***
+
+# Events
+
+
+
+### ArmorEvent
+
+
+
+* spg.lgdev.events.ArmorEquipEvent
+
+  The event that will execute when player equip the armor
+
+  `Player getPlayer()`
+
+  `ArmorType getArmorType()`
+
+  `ItemStack getPrevious()`
+
+  `ItemStack getNewArmor()`
+
+* spg.lgdev.events.ArmorRemoveEvent
+
+  The event that will execute when player unequip the armor
+
+  `Player getPlayer()`
+
+  `ArmorType getArmorType()`
+
+  `ItemStack getPrevious()`
+
+### PlayerAttackEvent
+
+  The event that will execute when player trying to attack (used for anticheat mostly)
+
+  `Player getPlayer()`
+
+### ReachEvent
+
+  The event that will execute when player trying to attack and including how far the player reach to the target (used for anticheat mostly)
+
+  `EntityPlayer getPlayer()`
+
+  `double getDistance()`
+
+  `double getDistanceSqrt()`
+
+### PacketCustomPayloadEvent
+
+  The event that will execute when player sent custom payload to the server (used for anticheat mostly)
+
+  `CraftPlayer getPlayer()`
+
+  `PacketPlayInCustomPayload getPayload()`
+
+  `String getName()`
+
+### PlayerPearlRefundEvent
+
+  The event that will execute when pearl refunds to the player
+
+  Cancellable
+
+  `Player getPlayer()`
+
+  `ItemStack getItemStack()`
+
+### PotionEffectEvent
+
+* org.bukkit.event.entity.PotionEffectAddEvent
+
+  The event that will be execute when adding effect to a living entity
+
+  Cancellable
+
+  `LivingEntity getEntity()`
+
+  `PotionEffect getEffect()`
+
+  `PotionEffectAddEvent.EffectCause getCause()`
+
+* org.bukkit.event.entity.PotionEffectRemoveEvent
+
+  The event that will be execute when adding effect to a living entity
+
+  Cancellable
+
+  `LivingEntity getEntity()`
+
+  `PotionEffect getEffect()`
+
+* org.bukkit.event.entity.PotionEffectExpireEvent
+
+  The event that will be execute when adding effect to a living entity
+
+  Cancellable
+
+  `LivingEntity getEntity()`
+
+  `PotionEffect getEffect()`
+
+  `int getDuration()`
+
+  `void setDuration(int duration)`
