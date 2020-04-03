@@ -10,6 +10,7 @@ Index:
   * [PlayerAttackEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#playerattackevent)
   * [ReachEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#reachevent)
   * [PacketCustomPayloadEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#packetcustompayloadevent)
+  * [PlayerPearlRefundEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#playerpearlrefundevent)
 
 
 
