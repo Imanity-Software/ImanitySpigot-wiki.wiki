@@ -5,4 +5,4 @@ Including how to install, setup, configure, api usage and make the spigot perfor
 
 The wiki is currently under writing, if you interested to help welcome to contact me :3
 
-Discord: 
+* [Discord](https://discord.gg/GBZKR3n)
