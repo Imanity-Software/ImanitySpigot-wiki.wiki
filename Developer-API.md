@@ -7,6 +7,7 @@ Index:
 * [AIHandler](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#aihandler)
 * [Events](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#events)
   * [ArmorEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#armorevent)
+  * [PlayerAttackEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#playerattackevent)
 
 
 
