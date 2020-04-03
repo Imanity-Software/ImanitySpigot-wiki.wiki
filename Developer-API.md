@@ -12,6 +12,7 @@ Index:
   * [PacketCustomPayloadEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#packetcustompayloadevent)
   * [PlayerPearlRefundEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#playerpearlrefundevent)
   * [PotionEffectEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#potioneffectevent)
+* [Extended API Methods](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#extended-api-methods)
 
 
 
