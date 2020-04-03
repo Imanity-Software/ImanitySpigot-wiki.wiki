@@ -258,3 +258,52 @@ public class ExampleAIHandler implements AIHandler {
   `int getDuration()`
 
   `void setDuration(int duration)`
+
+### EnderpearlLandEvent
+
+* org.bukkit.event.entity.EnderpearlLandEvent
+
+  The event that will be execute when an enderpearl land to a place
+
+  Cancellable
+
+  `EnderPearl getEntity()`
+
+  `EnderpearlLandEvent.Reason getReason()`
+
+  `Entity getHit()`
+
+
+***
+
+# Extended API Methods
+
+### Entity
+
+`Class: org.bukkit.entity.Entity`
+
+`boolean isStacked()` check if the entity is stacked (MobStacker)
+
+`boolean canStack()` check if the entity is stackable (MobStacker)
+
+`int getStackAmount()` get the stack amount of the entity (MobStacker)
+
+`void setStackAmount(int amount)` set stack amount of the entity (MobStacker)
+
+### Player
+
+`Class: org.bukkit.entity.Player`
+
+`Knockback getKnockback()` get knockback profile of the player
+
+`void setKnockback(Knockback knockback)` set knockback profile to the player
+
+`double getReachDistance()``get reach distance of the player
+
+`void setReachDistance(double reachDistance)` set reach distance to the player
+
+`boolean isCanPickupExperience()` check if the player is allowed to pickup experience orb
+
+`void setCanPickupExperience(boolean can)` set the player is allowed to pickup experience orb or not
+
+`int spigot().getPing()` get ping of the player
