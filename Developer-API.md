@@ -21,17 +21,17 @@ public class ExamplePacketHandler implements PacketHandler {
 
     @Override
     public void handleReceivedPacket(PlayerConnection connection, Packet packet) {
-        #The method to listen received packets
+        //The method to listen received packets
     }
 
     @Override
     public void handleSentPacket(PlayerConnection connection, Packet packet) {
-        #The method to listen sent packets
+        //The method to listen sent packets
     }
 
     @Override
     public boolean handleSentPacketCancellable(PlayerConnection connection, Packet packet) {
-        return true; #The same as handleReceivedPacket, but this one is cancellable, return true or false
+        return true; //The same as handleReceivedPacket, but this one is cancellable, return true or false
     }
 }
 ```
@@ -44,5 +44,7 @@ public class ExamplePacketHandler implements PacketHandler {
 ## MovementHandler
 
 MovementHandler is the thing to control player movements
+
 It is way better from bukkit PlayerMovement due to performance
+
 I would recommend to use this and disable PlayerMoveEvent if you can switch.
