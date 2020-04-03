@@ -301,7 +301,7 @@ public class ExampleAIHandler implements AIHandler {
 
 `void setKnockback(Knockback knockback)` set knockback profile to the player
 
-`double getReachDistance()``get reach distance of the player
+`double getReachDistance()` get reach distance of the player
 
 `void setReachDistance(double reachDistance)` set reach distance to the player
 
