@@ -17,7 +17,11 @@ Index:
 * [Extended API Methods](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#extended-api-methods)
   * [Entity](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#entity)
   * [Player](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#player)
-
+  * [Server](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#server)
+* [Properties](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#properties)
+* [Knockback](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#knockback)
+  * [Knockback Profile](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#profiles)
+  * [Knockback Module](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#modules)
 
 
 
@@ -323,3 +327,77 @@ public class ExampleAIHandler implements AIHandler {
 `void setCanPickupExperience(boolean can)` set the player is allowed to pickup experience orb or not
 
 `int spigot().getPing()` get ping of the player
+
+
+### Server
+
+`Class: org.bukkit.Server`
+
+`Properties getProperties()`
+
+`void setBiomeBase(final Biome from, final Biome to, final int plus)`
+
+`boolean isPrimaryThread(boolean includingWorlds)`
+
+`boolean isWorldThread()`
+
+
+***
+
+
+## Properties
+
+It is used to editing server properties while server is on
+
+Get from: Server.getProperties()
+
+`Class: spg.lgdev.Properties`
+
+`void setServerProperty(ServerProperty property, Object value)`
+
+`void savePropertiesFile()`
+
+
+***
+
+
+
+# Knockback
+
+There is a class that sort all profiles and modules of knockback
+
+`Class: spg.lgdev.knockback.KnockbackHandler`
+
+Get from `iSpigot.INSTANCE.getKnockbackHandler()`
+
+### Profiles
+
+* Get profile
+
+  `Knockback KnockbackHandler.getKnockbackProfile(String profileName)`
+
+* Register profile
+
+  `void KnockbackHandler.registerProfile(Knockback knockback)`
+
+* Unregister profile
+
+  `void KnockbackHandler.unregisterProfile(Knockback knockback)`
+
+* Set default profile
+
+  `void KnockbackHandler.setDefaultKnockback(Knockback knockback)`
+
+### Modules
+
+* Get module
+
+  `Class<? extends Knockback> getModule(String name)`
+
+* Register module
+
+  `void registerModule(String name, Class<? extends Knockback> module)`
+
+* Unregister module
+
+  `void unregisterModule(String name)`
