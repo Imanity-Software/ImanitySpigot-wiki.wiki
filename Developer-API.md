@@ -370,23 +370,25 @@ There is a class that sort all profiles and modules of knockback
 
 Get from `iSpigot.INSTANCE.getKnockbackHandler()`
 
+All methods below can be called from this class.
+
 ### Profiles
 
 * Get profile
 
-  `Knockback KnockbackHandler.getKnockbackProfile(String profileName)`
+  `Knockback getKnockbackProfile(String profileName)`
 
 * Register profile
 
-  `void KnockbackHandler.registerProfile(Knockback knockback)`
+  `void registerProfile(Knockback knockback)`
 
 * Unregister profile
 
-  `void KnockbackHandler.unregisterProfile(Knockback knockback)`
+  `void unregisterProfile(Knockback knockback)`
 
 * Set default profile
 
-  `void KnockbackHandler.setDefaultKnockback(Knockback knockback)`
+  `void setDefaultKnockback(Knockback knockback)`
 
 ### Modules
 
