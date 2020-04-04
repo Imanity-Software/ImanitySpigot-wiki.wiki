@@ -276,6 +276,17 @@ public class ExampleAIHandler implements AIHandler {
 
   `Entity getHit()`
 
+### EntityStackEvent
+
+* spg.lgdev.events.EntityStackEvent
+
+  The event that will be execute when mob stacker triggered
+
+  Cancellable
+
+  `Entity getEntity()`
+
+  `Entity getStacker()`
 
 ***
 
