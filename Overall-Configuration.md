@@ -1,7 +1,16 @@
+Not complete yet*
+
 Overall configuration is the config to let you adjust features, overall performance, thread management and premium message etc
 The configuration cannot be reload while server is on, you need to restart the server for reloading.
 
 File location: %Server Folder%/imanity.yml
+
+Index:
+
+* [misc](https://github.com/Imanity-Software/ImanitySpigot/wiki/Overall-Configuration#misc)
+* [asynchronous](https://github.com/Imanity-Software/ImanitySpigot/wiki/Overall-Configuration#asynchronous)
+* [anti_crash](https://github.com/Imanity-Software/ImanitySpigot/wiki/Overall-Configuration#anti_crash)
+* [thread](https://github.com/Imanity-Software/ImanitySpigot/wiki/Overall-Configuration#thread)
 
 # Sections
 
@@ -71,5 +80,3 @@ This section manage thread related things, some feature in asynchronous section 
   * path_search: ImanitySpigot had built in async ai path searching, this option controls how many thread to handle it
 
   * world_management: This option controls how many thread to seperate workload from parallel world calculation, If there is more world then the thread amount, it will use the thread that been used
-
-Not complete yet*
