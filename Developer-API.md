@@ -298,6 +298,12 @@ public class ExampleAIHandler implements AIHandler {
 
 # Extended API Methods
 
+### World
+
+`Class: org.bukkit.World`
+
+`CompletableFuture<Block> getBlockAtAsync(Location location)` get block without forcing chunk loading and doing in world thread
+
 ### Entity
 
 `Class: org.bukkit.entity.Entity`
