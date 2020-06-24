@@ -15,6 +15,7 @@ Index:
   * [EnderpearlLandEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#enderpearllandevent)
   * [EntityStackEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#entitystackevent)
 * [Extended API Methods](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#extended-api-methods)
+  * [World](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#world)
   * [Entity](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#entity)
   * [Player](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#player)
   * [Server](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#server)
