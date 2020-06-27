@@ -321,6 +321,8 @@ public class ExampleAIHandler implements AIHandler {
 
 `Class: org.bukkit.entity.Player`
 
+`void hidePlayer(Player target, boolean hideInTab)` hide player but you can chose to not hide in tablis
+
 `Knockback getKnockback()` get knockback profile of the player
 
 `void setKnockback(Knockback knockback)` set knockback profile to the player
