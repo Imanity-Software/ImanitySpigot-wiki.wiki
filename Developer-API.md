@@ -295,6 +295,26 @@ public class ExampleAIHandler implements AIHandler {
 
   `Entity getStacker()`
 
+### TabCompleteEvent
+
+* org.bukkit.event.server.TabCompleteEvent
+
+  The event that will be execute when command tab complete
+
+  Cancellable
+
+  `CommandSender getSender()`
+
+  `String getBuffer()`
+
+  `List<String> getCompletions()`
+
+  `boolean isCommand()`
+
+  `org.bukkit.Location getLocation()`
+
+  `setCompletions(List<String> completions)`
+
 ***
 
 # Extended API Methods
