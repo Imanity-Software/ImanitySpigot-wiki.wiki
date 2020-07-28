@@ -14,6 +14,7 @@ Index:
   * [PotionEffectEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#potioneffectevent)
   * [EnderpearlLandEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#enderpearllandevent)
   * [EntityStackEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#entitystackevent)
+  * [TabCompleteEvent](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#tabcompleteevent)
 * [Extended API Methods](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#extended-api-methods)
   * [World](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#world)
   * [Entity](https://github.com/Imanity-Software/ImanitySpigot/wiki/Developer-API#entity)
