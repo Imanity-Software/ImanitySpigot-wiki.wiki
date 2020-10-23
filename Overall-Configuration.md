@@ -80,3 +80,34 @@ This section manage thread related things, some feature in asynchronous section 
   * path_search: ImanitySpigot had built in async ai path searching, this option controls how many thread to handle it
 
   * world_management: This option controls how many thread to seperate workload from parallel world calculation, If there is more world then the thread amount, it will use the thread that been used
+
+## thread_type:
+
+This section manage to configure how some threads to be executed, this normally wouldn't be changed, we suggest to keep default
+
+There are 3 kinds of options:
+ - EXECUTOR - Use executor to run directly
+ - SCHEDULED_EXECUTOR - Use executor to execute with scheduler ticking
+ - JAVA_THREAD - Use java thread to run
+
+  * hit_detection: For Async Hit Detection Thread
+
+## command:
+
+This section provides you the ability to configure or toggle the commands
+
+  * ping_command: Enable/Disable the "/ping" command, this command is used to check their latency of the connection
+
+  * cpu_information_in_tps_command: Enable/Disable to display your cpu information (cores and cpu load), disable it would reduce a LITTLE bit of loads for /tps (basically no different)
+
+  * blocked_server_reload_command: Toggle to disable /reload command in the server, why? first via-version and via-rewind does not support /reload command, so our spigot does not design for reload command and we don't recommend to use reload AT ALL, if you KNOW what you were doing, you can set it to false
+
+  * knockback_aliases: To configure the aliases for /knockback command, it's needs to be changed when there are some plugin command also uses /kb as their command aliases
+
+## cannons:
+
+  * break_obsidian: Toggle the ability for tnt to break obsidians
+
+  * cannon_left_shooting: Toggle the ability for tnt left shooters
+
+  * hide_tnt_entities: Toggle to hide tnt entities (improve client side fps)
